@@ -1,0 +1,32 @@
+print ("---Brinquedo: Tubo Selvagem---")
+import time
+
+Pessoas=input("Todas estão sentadas na boia? ")
+Quantidade=input("Está faltando mais alguma pessoa na boia ? ")
+
+
+
+if Pessoas=="Sim":
+    print("Confirmado")
+
+elif Pessoas=="Não":
+    print("")
+    print("Todos devem estar sentados!")
+
+if Pessoas == "Sim" and Quantidade == "Não":
+    
+    cont= 15
+    while cont >= 1:
+        if cont == 15:
+         print("Aguarde!🟥")
+        elif cont == 10:
+            print("Quase lá!⚠️")
+        elif cont == 1:
+            print("Vai!🟩")
+    
+        print(cont)
+        time.sleep(1)
+        cont-=1
+
+else:
+    print("Não podemos ir espere por favor⚠️")
